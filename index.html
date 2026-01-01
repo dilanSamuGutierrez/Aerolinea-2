@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <title>Web Design Mastery | TravelWorld</title>
+  </head>
+  <body>
+
+  <!-- WhatsApp Floating Button -->
+  <a
+    href="https://wa.me/573001234567"
+    class="floating-wp"
+    target="_blank"
+    aria-label="WhatsApp"
+  >
+    <i class="ri-whatsapp-line"></i>
+  </a>
+
+  <!-- Scroll to Top Button -->
+  <button class="floating-top" id="scrollTopBtn" aria-label="Volver arriba">
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+    <nav>
+      <div class="nav__header">
+        <div class="nav__logo">
+          <a href="#" class="logo">TravelWorld</a>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home">Inicio</a></li>
+        <li><a href="#about">Sobre nosotros</a></li>
+        <li><a href="#tour">Tour</a></li>
+        <li><a href="#package">Paquetes</a></li>
+        <li><a href="#reserva">Reservar viaje</a></li>
+        <li></li>
+      </ul>
+      <div class="nav__btns">
+        <button class="btn">Contacto</button>
+      </div>
+    </nav>
+
+    <header class="hero" id="home">
+      <div class="hero__overlay"></div>
+
+      <div class="hero__content">
+        <h1>Viaja sin estrés,<br>nosotros nos encargamos</h1>
+        <p>Planes completos, precios claros y acompañamiento antes y durante tu viaje.</p>
+        <a href="#package" class="btn hero__btn">Ver planes disponibles</a>
+
+        <div class="hero__socials">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+      </div>
+
+      <div class="hero__cards">
+        <div class="hero__card active">
+          <img src="/assets/destination-1.jpg" alt="Playa">
+          <div class="hero__card__text">
+            <h4>Playas paradisíacas</h4>
+            <p>Relájate en los mejores destinos del Caribe</p>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <img src="/assets/destination-2.jpg" alt="Montaña">
+          <div class="hero__card__text">
+            <h4>Aventuras en la montaña</h4>
+            <p>Explora paisajes únicos y naturales</p>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <img src="/assets/destination-3.jpg" alt="Ciudad">
+          <div class="hero__card__text">
+            <h4>Ciudades increíbles</h4>
+            <p>Vive experiencias urbanas inolvidables</p>
+          </div>
+        </div>
+      </div>
+
+      
+    </header>
+
+ 
+    <section class="section__container journey__container" id="tour">
+      <h2 class="section__header">Viajar no debería ser tan complicado</h2>
+      <p class="section__description">
+        Si planear un viaje te estresa más de lo que te emociona, no estás solo.
+      </p>
+
+      <div class="journey__grid">
+
+        <!-- Dolor 1 -->
+        <div class="journey__card">
+          <div class="journey__card__bg">
+            <span><i class="ri-time-line"></i></span>
+            <h4>Tiempo perdido</h4>
+          </div>
+          <div class="journey__card__content">
+            <span><i class="ri-time-line"></i></span>
+            <h4>Horas buscando sin decidir</h4>
+            <p>
+              Vuelos, hoteles y precios que solo generan más dudas.
+            </p>
+          </div>
+        </div>
+
+        <!-- Dolor 2 -->
+        <div class="journey__card">
+          <div class="journey__card__bg">
+            <span><i class="ri-question-line"></i></span>
+            <h4>Miedo a equivocarte</h4>
+          </div>
+          <div class="journey__card__content">
+            <span><i class="ri-question-line"></i></span>
+            <h4>¿Y si no es como lo imaginas?</h4>
+            <p>
+              Destinos bonitos en fotos, pero decepcionantes en realidad.
+            </p>
+          </div>
+        </div>
+
+        <!-- Dolor 3 -->
+        <div class="journey__card">
+          <div class="journey__card__bg">
+            <span><i class="ri-money-dollar-circle-line"></i></span>
+            <h4>Gastar de más</h4>
+          </div>
+          <div class="journey__card__content">
+            <span><i class="ri-money-dollar-circle-line"></i></span>
+            <h4>Errores que cuestan dinero</h4>
+            <p>
+              Mala planificación que arruina el presupuesto del viaje.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="journey__final">
+        Viajar debería sentirse como emoción desde el inicio,<br>
+        no como un problema por resolver.
+      </p>
+    </section>
+
+
+   <section class="section__container showcase__container" id="package">
+      <div class="showcase__image">
+        <img src="assets/showcase.jpg" alt="Viajes sin estrés" />
+      </div>
+
+      <div class="showcase__content">
+        <h4>Viaja con tranquilidad desde el primer día</h4>
+
+        <p>
+          Nosotros nos encargamos de todo para que tú solo te preocupes por
+          disfrutar. Diseñamos viajes claros, bien planeados y sin sorpresas.
+        </p>
+
+        <p>
+          Destinos que sí valen la pena, presupuestos bien calculados y
+          experiencias pensadas para que cada momento se sienta como debería:
+          emocionante, simple y memorable.
+        </p>
+
+        <div class="showcase__btn">
+          <button class="btn">
+            Ver planes disponibles
+            <span><i class="ri-arrow-right-line"></i></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section__container banner__container">
+      <div class="banner__card">
+        <h4 data-target="10" data-suffix="+">0</h4>
+        <p>Años de Experiencia</p>
+      </div>
+      <div class="banner__card">
+        <h4 data-target="12000">0</h4>
+        <p>Clientes Felices</p>
+      </div>
+      <div class="banner__card">
+        <h4 data-target="4.8">0</h4>
+        <p>Rating</p>
+      </div>
+    </section>
+
+    <section class="section__container discover__container">
+      <h2 class="section__header">Todo lo que tu viaje necesita, incluido</h2>
+      <p class="section__description">
+        Sin costos ocultos. Sin improvisaciones. Solo disfrutar.
+      </p>
+
+      <div class="discover__grid">
+
+        <!-- Incluye 1 -->
+        <div class="discover__card">
+          <span><i class="ri-plane-line"></i></span>
+          <h4>Vuelos organizados</h4>
+          <p>
+            Opciones claras, bien conectadas y adaptadas a tu viaje.
+          </p>
+        </div>
+
+        <!-- Incluye 2 -->
+        <div class="discover__card">
+          <span><i class="ri-hotel-line"></i></span>
+          <h4>Alojamiento seleccionado</h4>
+          <p>
+            Hoteles verificados por ubicación, comodidad y experiencia.
+          </p>
+        </div>
+
+        <!-- Incluye 3 -->
+        <div class="discover__card">
+          <span><i class="ri-taxi-line"></i></span>
+          <h4>Traslados incluidos</h4>
+          <p>
+            Te movemos sin estrés desde tu llegada hasta el regreso.
+          </p>
+        </div>
+
+        <!-- Incluye 4 -->
+        <div class="discover__card">
+          <span><i class="ri-map-pin-line"></i></span>
+          <h4>Experiencias locales</h4>
+          <p>
+            Actividades que realmente valen la pena en cada destino.
+          </p>
+        </div>
+
+        <!-- Incluye 5 -->
+        <div class="discover__card">
+          <span><i class="ri-customer-service-2-line"></i></span>
+          <h4>Acompañamiento real</h4>
+          <p>
+            Te apoyamos antes y durante el viaje, cuando lo necesites.
+          </p>
+        </div>
+
+        <div class="discover__card">
+          <span><i class="ri-shield-check-line"></i></span>
+          <h4>Viaje seguro</h4>
+          <p>
+            Proveedores confiables y respaldo en cada etapa del viaje.
+          </p>
+        </div>
+
+
+      </div>
+    </section>
+
+    <section class="section__container destination__container" id="about">
+      <h2 class="section__header">Un viaje para cada estilo</h2>
+      <p class="section__description">
+        Elige cómo quieres vivir tu próxima experiencia.
+      </p>
+
+      <div class="destination__grid">
+
+        <!-- Pareja -->
+        <div class="destination__card">
+          <img src="assets/destination-1.jpg" alt="Viajes en pareja" />
+          <div class="destination__card__details">
+            <div>
+              <h4>Viajes en pareja</h4>
+              <p>Romance, momentos únicos y desconexión</p>
+            </div>
+            <div class="destination__rating">
+              <span><i class="ri-arrow-right-line"></i></span>
+              Ver plan
+            </div>
+          </div>
+        </div>
+
+        <!-- Familia -->
+        <div class="destination__card">
+          <img src="assets/destination-2.jpg" alt="Viajes familiares" />
+          <div class="destination__card__details">
+            <div>
+              <h4>Viajes familiares</h4>
+              <p>Comodidad, seguridad y diversión para todos</p>
+            </div>
+            <div class="destination__rating">
+              <span><i class="ri-arrow-right-line"></i></span>
+              Ver plan
+            </div>
+          </div>
+        </div>
+
+        <!-- Aventura -->
+        <div class="destination__card">
+          <img src="assets/destination-3.jpg" alt="Viajes de aventura" />
+          <div class="destination__card__details">
+            <div>
+              <h4>Aventura</h4>
+              <p>Explorar, moverte y salir de la rutina</p>
+            </div>
+            <div class="destination__rating">
+              <span><i class="ri-arrow-right-line"></i></span>
+              Ver plan
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="cta" id="home">
+      <div class="header__container">
+        <div class="header__content">
+          <p>TU PRÓXIMO VIAJE EMPIEZA HOY</p>
+          <h1> Viaja sin estrés.</h1>
+          <div class="header__btns">
+            <button class="btn">Quiero cotizar mi viaje</button>
+            <a href="#">
+              <span><i class="ri-play-circle-fill"></i></span>
+            </a>
+          </div>
+        </div>
+        <div class="header__image">
+          <img src="assets/header.png" alt="header" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container client__container">
+      <h2 class="section__header">Amado por miles de viajeros</h2>
+      <p class="section__description">
+        Descubre historias de aventura y recuerdos inolvidables a través de las
+        experiencias de nuestros viajeros.
+      </p>
+
+      <div class="swiper">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <div class="client__card">
+              <div class="client__content">
+                <div class="client__rating">
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                </div>
+                <p>
+                  TravelWorld transformó por completo mi forma de viajar. Desde descubrir
+                  joyas ocultas en ciudades vibrantes hasta encontrar retiros
+                  tranquilos fuera de lo común, cada detalle estuvo perfectamente
+                  planeado. ¡Recomiendo TravelWorld a cualquiera que quiera llevar su
+                  experiencia de viaje a otro nivel!
+                </p>
+              </div>
+              <div class="client__details">
+                <img src="assets/client-1.jpg" alt="cliente" />
+                <div>
+                  <h4>John Adams</h4>
+                  <h5>Blogger de viajes</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="client__card">
+              <div class="client__content">
+                <div class="client__rating">
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                </div>
+                <p>
+                  Mi última aventura con TravelWorld fue simplemente espectacular.
+                  Los itinerarios personalizados y las recomendaciones me llevaron
+                  a lugares increíbles que jamás habría encontrado por mi cuenta.
+                  ¡Ya estoy planeando mi próximo viaje con ellos!
+                </p>
+              </div>
+              <div class="client__details">
+                <img src="assets/client-2.jpg" alt="cliente" />
+                <div>
+                  <h4>Emily Thompson</h4>
+                  <h5>Amante de la aventura</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="client__card">
+              <div class="client__content">
+                <div class="client__rating">
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                </div>
+                <p>
+                  TravelWorld me brindó una experiencia transformadora para mi
+                  investigación sobre lugares históricos. Las perspectivas únicas
+                  y la planificación ofrecida me permitieron apreciar los sitios
+                  desde un enfoque totalmente nuevo. Recomiendo ampliamente sus
+                  servicios a historiadores y amantes de la cultura.
+                </p>
+              </div>
+              <div class="client__details">
+                <img src="assets/client-3.jpg" alt="cliente" />
+                <div>
+                  <h4>Sarah Lee</h4>
+                  <h5>Historiadora cultural</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="client__card">
+              <div class="client__content">
+                <div class="client__rating">
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                  <span><i class="ri-star-fill"></i></span>
+                </div>
+                <p>
+                  Encontrar el equilibrio entre trabajo y viajes puede ser difícil,
+                  pero TravelWorld lo hizo fácil. Su planificación eficiente y excelentes
+                  recomendaciones me ayudaron a aprovechar cada momento libre del
+                  viaje. Sin duda volveré a viajar con ellos.
+                </p>
+              </div>
+              <div class="client__details">
+                <img src="assets/client-4.jpg" alt="cliente" />
+                <div>
+                  <h4>David Patel</h4>
+                  <h5>Ejecutivo empresarial</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <div class="footer__logo">
+            <a href="#" class="logo">TravelWorld</a>
+          </div>
+          <p>
+            Explora el mundo de forma fácil y emocionante con nuestra plataforma
+            integral de viajes. Tu aventura comienza aquí, donde la planificación
+            sin complicaciones se une a experiencias inolvidables.
+          </p>
+          <ul class="footer__socials">
+            <li>
+              <a href="#"><i class="ri-facebook-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-instagram-line"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-youtube-line"></i></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Enlaces rápidos</h4>
+          <ul class="footer__links">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Vuelos</a></li>
+            <li><a href="#">Hoteles</a></li>
+            <li><a href="#">Cruceros</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Contáctanos</h4>
+          <ul class="footer__links">
+            <li>
+              <a href="#">
+                <span><i class="ri-phone-fill"></i></span> +91 9876543210
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <span><i class="ri-record-mail-line"></i></span> info@TravelWorld
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <span><i class="ri-map-pin-2-fill"></i></span> Nueva Delhi, India
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Suscríbete</h4>
+          <form action="/">
+            <input type="text" placeholder="Ingresa tu correo electrónico" />
+            <button class="btn">Suscribirse</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bar">
+        Copyright © 2024 Web Design Mastery. Todos los derechos reservados.
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
